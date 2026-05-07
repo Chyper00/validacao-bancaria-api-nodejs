@@ -1,0 +1,20 @@
+{
+  "account": 9999,
+  "transactions": [
+    {
+      "dtTransaction": "20260311",
+      "description": "Payment",
+      "value": 150.5
+    },
+    {
+      "dtTransaction": "20260310",
+      "description": "Transfer",
+      "value": 200
+    },
+    {
+      "dtTransaction": "29990101",
+      "description": "ab",
+      "value": -10
+    }
+  ]
+}
